@@ -1,6 +1,6 @@
 cask "termkick" do
-  version "10282026.07.24.1"
-  sha256 "57c0658f1831beec54842b0935bcdf3ec672f8beb075afe2dac84ed8b089e100"
+  version "11142026.06.09.1"
+  sha256 "f2b3f90d6e0e3c6cca120880e0dfcd8a816b43a0544f1f486f99e2c10d0f02aa"
 
   url "https://products.n0agi.com/termkick/termkick-#{version}.zip"
   name "termkick"
