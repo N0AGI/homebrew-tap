@@ -9,7 +9,7 @@ cask "dock2deck" do
   homepage "https://products.n0agi.com/dock2deck/"
 
   # Universal build (lipo: x86_64 arm64, CLI #72 2026-12-12), so no arch limit.
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Dock2Deck.app"
 
